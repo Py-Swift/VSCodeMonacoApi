@@ -1,0 +1,16 @@
+/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/CodeAction.swift
+/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Completion.swift
+/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Diagnostic.swift
+/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Editor/EditorActions.swift
+/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Editor/EditorConfiguration.swift
+/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Editor/EditorEnums.swift
+/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Editor/EditorInterfaces.swift
+/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Editor/EditorMarkers.swift
+/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Editor/EditorModel.swift
+/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Editor/EditorOptions.swift
+/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Hover.swift
+/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/IRange.swift
+/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/JSON.swift
+/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/LanguageFeatures.swift
+/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Languages.swift
+/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Symbols.swift

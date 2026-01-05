@@ -1,0 +1,3 @@
+module JavaScriptFoundationCompat {
+    header "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/x86_64-apple-macosx/debug/JavaScriptFoundationCompat.build/include/JavaScriptFoundationCompat-Swift.h"
+}

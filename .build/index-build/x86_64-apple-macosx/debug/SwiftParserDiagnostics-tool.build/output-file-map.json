@@ -1,0 +1,96 @@
+{
+  "": {
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/master.swiftdeps"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftParserDiagnostics/DiagnosticExtensions.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/DiagnosticExtensions.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/DiagnosticExtensions.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/DiagnosticExtensions~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/DiagnosticExtensions.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/DiagnosticExtensions.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftParserDiagnostics/LexerDiagnosticMessages.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/LexerDiagnosticMessages.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/LexerDiagnosticMessages.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/LexerDiagnosticMessages~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/LexerDiagnosticMessages.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/LexerDiagnosticMessages.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftParserDiagnostics/MissingNodesError.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/MissingNodesError.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/MissingNodesError.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/MissingNodesError~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/MissingNodesError.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/MissingNodesError.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftParserDiagnostics/MissingTokenError.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/MissingTokenError.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/MissingTokenError.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/MissingTokenError~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/MissingTokenError.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/MissingTokenError.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftParserDiagnostics/MultiLineStringLiteralDiagnosticsGenerator.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/MultiLineStringLiteralDiagnosticsGenerator.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/MultiLineStringLiteralDiagnosticsGenerator.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/MultiLineStringLiteralDiagnosticsGenerator~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/MultiLineStringLiteralDiagnosticsGenerator.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/MultiLineStringLiteralDiagnosticsGenerator.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftParserDiagnostics/ParseDiagnosticsGenerator.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/ParseDiagnosticsGenerator.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/ParseDiagnosticsGenerator.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/ParseDiagnosticsGenerator~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/ParseDiagnosticsGenerator.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/ParseDiagnosticsGenerator.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftParserDiagnostics/ParserDiagnosticMessages.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/ParserDiagnosticMessages.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/ParserDiagnosticMessages.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/ParserDiagnosticMessages~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/ParserDiagnosticMessages.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/ParserDiagnosticMessages.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftParserDiagnostics/PresenceUtils.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/PresenceUtils.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/PresenceUtils.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/PresenceUtils~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/PresenceUtils.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/PresenceUtils.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftParserDiagnostics/SyntaxExtensions.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/SyntaxExtensions.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/SyntaxExtensions.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/SyntaxExtensions~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/SyntaxExtensions.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/SyntaxExtensions.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftParserDiagnostics/Utils.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/Utils.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/Utils.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/Utils~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/Utils.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/Utils.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftParserDiagnostics/generated/ChildNameForDiagnostics.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/ChildNameForDiagnostics.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/ChildNameForDiagnostics.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/ChildNameForDiagnostics~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/ChildNameForDiagnostics.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/ChildNameForDiagnostics.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftParserDiagnostics/generated/SyntaxKindNameForDiagnostics.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/SyntaxKindNameForDiagnostics.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/SyntaxKindNameForDiagnostics.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/SyntaxKindNameForDiagnostics~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/SyntaxKindNameForDiagnostics.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/SyntaxKindNameForDiagnostics.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftParserDiagnostics/generated/TokenNameForDiagnostics.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/TokenNameForDiagnostics.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/TokenNameForDiagnostics.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/TokenNameForDiagnostics~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/TokenNameForDiagnostics.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftParserDiagnostics-tool.build/TokenNameForDiagnostics.dia"
+  }
+}

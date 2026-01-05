@@ -1,0 +1,47 @@
+{
+  "object" : {
+    "artifacts" : [
+
+    ],
+    "dependencies" : [
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "javascriptkit",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/swiftwasm/JavaScriptKit",
+          "name" : "JavaScriptKit"
+        },
+        "state" : {
+          "checkoutState" : {
+            "revision" : "4b327dc40d3931c2236ed43c6b47325c17c88afe",
+            "version" : "0.37.0"
+          },
+          "name" : "sourceControlCheckout"
+        },
+        "subpath" : "JavaScriptKit"
+      },
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "swift-syntax",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/swiftlang/swift-syntax",
+          "name" : "swift-syntax"
+        },
+        "state" : {
+          "checkoutState" : {
+            "revision" : "f99ae8aa18f0cf0d53481901f88a0991dc3bd4a2",
+            "version" : "601.0.1"
+          },
+          "name" : "sourceControlCheckout"
+        },
+        "subpath" : "swift-syntax"
+      }
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}

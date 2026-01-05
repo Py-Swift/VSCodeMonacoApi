@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/JavaScriptEventLoopTestSupport.build/master.swiftdeps"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/JavaScriptKit/Sources/JavaScriptEventLoopTestSupport/JavaScriptEventLoopTestSupport.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/JavaScriptEventLoopTestSupport.build/JavaScriptEventLoopTestSupport.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/JavaScriptEventLoopTestSupport.build/JavaScriptEventLoopTestSupport.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/JavaScriptEventLoopTestSupport.build/JavaScriptEventLoopTestSupport~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/JavaScriptEventLoopTestSupport.build/JavaScriptEventLoopTestSupport.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/JavaScriptEventLoopTestSupport.build/JavaScriptEventLoopTestSupport.dia"
+  }
+}

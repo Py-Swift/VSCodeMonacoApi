@@ -1,0 +1,110 @@
+{
+  "": {
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/master.swiftdeps"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftSyntaxBuilder/ConvenienceInitializers.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ConvenienceInitializers.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ConvenienceInitializers.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ConvenienceInitializers~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ConvenienceInitializers.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ConvenienceInitializers.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftSyntaxBuilder/DeclSyntaxParseable.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/DeclSyntaxParseable.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/DeclSyntaxParseable.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/DeclSyntaxParseable~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/DeclSyntaxParseable.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/DeclSyntaxParseable.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftSyntaxBuilder/Indenter.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/Indenter.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/Indenter.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/Indenter~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/Indenter.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/Indenter.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftSyntaxBuilder/ListBuilder.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ListBuilder.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ListBuilder.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ListBuilder~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ListBuilder.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ListBuilder.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftSyntaxBuilder/ResultBuilderExtensions.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ResultBuilderExtensions.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ResultBuilderExtensions.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ResultBuilderExtensions~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ResultBuilderExtensions.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ResultBuilderExtensions.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftSyntaxBuilder/SwiftSyntaxBuilderCompatibility.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SwiftSyntaxBuilderCompatibility.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SwiftSyntaxBuilderCompatibility.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SwiftSyntaxBuilderCompatibility~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SwiftSyntaxBuilderCompatibility.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SwiftSyntaxBuilderCompatibility.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftSyntaxBuilder/Syntax+StringInterpolation.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/Syntax+StringInterpolation.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/Syntax+StringInterpolation.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/Syntax+StringInterpolation~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/Syntax+StringInterpolation.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/Syntax+StringInterpolation.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftSyntaxBuilder/SyntaxNodeWithBody.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SyntaxNodeWithBody.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SyntaxNodeWithBody.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SyntaxNodeWithBody~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SyntaxNodeWithBody.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SyntaxNodeWithBody.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftSyntaxBuilder/SyntaxParsable+ExpressibleByStringInterpolation.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SyntaxParsable+ExpressibleByStringInterpolation.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SyntaxParsable+ExpressibleByStringInterpolation.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SyntaxParsable+ExpressibleByStringInterpolation~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SyntaxParsable+ExpressibleByStringInterpolation.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SyntaxParsable+ExpressibleByStringInterpolation.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftSyntaxBuilder/ValidatingSyntaxNodes.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ValidatingSyntaxNodes.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ValidatingSyntaxNodes.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ValidatingSyntaxNodes~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ValidatingSyntaxNodes.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ValidatingSyntaxNodes.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftSyntaxBuilder/WithTrailingCommaSyntax+EnsuringTrailingComma.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/WithTrailingCommaSyntax+EnsuringTrailingComma.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/WithTrailingCommaSyntax+EnsuringTrailingComma.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/WithTrailingCommaSyntax+EnsuringTrailingComma~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/WithTrailingCommaSyntax+EnsuringTrailingComma.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/WithTrailingCommaSyntax+EnsuringTrailingComma.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftSyntaxBuilder/generated/BuildableNodes.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/BuildableNodes.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/BuildableNodes.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/BuildableNodes~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/BuildableNodes.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/BuildableNodes.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftSyntaxBuilder/generated/RenamedChildrenBuilderCompatibility.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/RenamedChildrenBuilderCompatibility.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/RenamedChildrenBuilderCompatibility.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/RenamedChildrenBuilderCompatibility~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/RenamedChildrenBuilderCompatibility.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/RenamedChildrenBuilderCompatibility.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftSyntaxBuilder/generated/ResultBuilders.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ResultBuilders.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ResultBuilders.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ResultBuilders~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ResultBuilders.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/ResultBuilders.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/checkouts/swift-syntax/Sources/SwiftSyntaxBuilder/generated/SyntaxExpressibleByStringInterpolationConformances.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SyntaxExpressibleByStringInterpolationConformances.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SyntaxExpressibleByStringInterpolationConformances.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SyntaxExpressibleByStringInterpolationConformances~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SyntaxExpressibleByStringInterpolationConformances.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/SwiftSyntaxBuilder-tool.build/SyntaxExpressibleByStringInterpolationConformances.dia"
+  }
+}

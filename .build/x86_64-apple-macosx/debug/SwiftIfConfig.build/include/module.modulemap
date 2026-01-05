@@ -1,0 +1,3 @@
+module SwiftIfConfig {
+    header "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/x86_64-apple-macosx/debug/SwiftIfConfig.build/include/SwiftIfConfig-Swift.h"
+}

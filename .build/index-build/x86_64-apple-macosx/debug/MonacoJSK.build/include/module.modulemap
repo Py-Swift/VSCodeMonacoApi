@@ -1,0 +1,3 @@
+module MonacoJSK {
+    header "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoJSK.build/include/MonacoJSK-Swift.h"
+}

@@ -1,0 +1,117 @@
+{
+  "": {
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/master.swiftdeps"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/CodeAction.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/CodeAction.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/CodeAction.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/CodeAction~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/CodeAction.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/CodeAction.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Completion.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Completion.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Completion.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Completion~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Completion.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Completion.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Diagnostic.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Diagnostic.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Diagnostic.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Diagnostic~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Diagnostic.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Diagnostic.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Editor/EditorActions.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorActions.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorActions.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorActions~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorActions.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorActions.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Editor/EditorConfiguration.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorConfiguration.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorConfiguration.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorConfiguration~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorConfiguration.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorConfiguration.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Editor/EditorEnums.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorEnums.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorEnums.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorEnums~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorEnums.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorEnums.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Editor/EditorInterfaces.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorInterfaces.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorInterfaces.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorInterfaces~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorInterfaces.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorInterfaces.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Editor/EditorMarkers.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorMarkers.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorMarkers.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorMarkers~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorMarkers.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorMarkers.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Editor/EditorModel.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorModel.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorModel.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorModel~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorModel.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorModel.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Editor/EditorOptions.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorOptions.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorOptions.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorOptions~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorOptions.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/EditorOptions.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Hover.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Hover.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Hover.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Hover~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Hover.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Hover.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/IRange.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/IRange.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/IRange.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/IRange~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/IRange.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/IRange.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/JSON.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/JSON.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/JSON.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/JSON~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/JSON.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/JSON.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/LanguageFeatures.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/LanguageFeatures.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/LanguageFeatures.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/LanguageFeatures~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/LanguageFeatures.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/LanguageFeatures.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Languages.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Languages.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Languages.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Languages~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Languages.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Languages.dia"
+  },
+  "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/Sources/MonacoApi/Symbols.swift": {
+    "dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Symbols.d",
+    "object": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Symbols.swift.o",
+    "swiftmodule": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Symbols~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Symbols.swiftdeps",
+    "diagnostics": "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/index-build/x86_64-apple-macosx/debug/MonacoApi.build/Symbols.dia"
+  }
+}

@@ -1,0 +1,3 @@
+module _SwiftSyntaxGenericTestSupport {
+    header "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/x86_64-apple-macosx/debug/_SwiftSyntaxGenericTestSupport.build/include/_SwiftSyntaxGenericTestSupport-Swift.h"
+}

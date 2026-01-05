@@ -1,3 +1,0 @@
-module SwiftDiagnostics {
-    header "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/x86_64-apple-macosx/debug/SwiftDiagnostics-tool.build/include/SwiftDiagnostics-Swift.h"
-}

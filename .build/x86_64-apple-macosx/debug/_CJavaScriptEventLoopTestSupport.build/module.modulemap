@@ -1,4 +1,0 @@
-module _CJavaScriptEventLoopTestSupport {
-    umbrella "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/checkouts/JavaScriptKit/Sources/_CJavaScriptEventLoopTestSupport/include"
-    export *
-}

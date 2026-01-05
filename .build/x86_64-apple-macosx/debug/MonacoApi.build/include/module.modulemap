@@ -1,3 +1,0 @@
-module MonacoApi {
-    header "/Volumes/CodeSSD/GitHub/PySwiftKitDemoPlugin/VSCodeMonacoApi/.build/x86_64-apple-macosx/debug/MonacoApi.build/include/MonacoApi-Swift.h"
-}
